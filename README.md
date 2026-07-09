@@ -6,4 +6,4 @@
 console.log("Hello World");
 ```
 
-> Esta linha foi criada usando a vranch `feat-1`
+> Esta linha foi criada usando a branch `feat-1`
