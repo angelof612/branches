@@ -2,4 +2,6 @@
 
 > Esta linha foi criada usando a branch `dev`
 
-> Esta linha foi criada pra causar conflitos usando a branch `dev`, mas era para estar na branch `feat-3`
+```javascript
+console.log("Hello World!");
+```
